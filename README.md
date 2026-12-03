@@ -30,12 +30,14 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **⚡ [SlotFlow Booking Engine](https://github.com/charan300804/slotflow-booking-engine)** | TypeScript booking and scheduling engine with CI workflows, unit tests, and Render deployment. | `TypeScript`, `Node.js`, `Jest`, `Docker` |
+| **⚙️ [Task-Flow](https://github.com/charan300804/Task-Flow)** | Distributed job processing platform & ML task scheduler with load tests and CI. | `Python`, `FastAPI`, `Redis`, `PostgreSQL`, `React` |
+| **📦 [Warehouse Inventory OpenEnv](https://github.com/charan300804/warehouse-inventory-openenv)** | OpenEnv simulation environment for training and evaluating AI agents in warehouse logistics. | `Python`, `FastAPI`, `Docker`, `OpenEnv` |
 | **🎮 [Autonomous Racing AI](https://github.com/charan300804/AI-HILL-CLIMB-RACING)** | Reinforcement Learning agent playing *Hill Climb Racing* autonomously. | `Python`, `YOLOv8`, `DQN`, `PyAutoGUI` |
-| **🔍 [HGT Fake Review Detector](https://github.com/charan300804/hgt-fake-review-detection)** | AI Fraud classifier using Heterogeneous Graph Transformers. | `PyTorch Geometric`, `TypeScript`, `Next.js` |
-| **🏭 [ComminuTech AI (SIH2)](https://github.com/charan300804/SIH2)** | Advanced Next.js platform optimizing mining energy & predicting faults. | `Next.js`, `Firebase`, `Genkit AI`, `Gemini` |
-| **🚀 [GigFlow Marketplace](https://github.com/charan300804/GigFlow)** | Premium freelance marketplace featuring real-time socket communication. | `React`, `Node.js`, `Socket.io`, `Redux` |
-| **🧠 [PsyConnect](https://github.com/charan300804/PsyConnect)** | Psychological first-aid and mental health platform with PHQ-9/GAD-7 assessments. | `Next.js`, `Firebase`, `Genkit AI`, `Tailwind` |
-| **📚 [Gyan Setu](https://github.com/charan300804/GyanSetu)** | Digital learning platform bridging educational gaps in rural schools. | `Next.js`, `Firebase`, `Genkit AI`, `TypeScript` |
+| **🔍 [HGT Fake Review Detector](https://github.com/charan300804/hgt-fake-review-detection)** | AI fraud classifier using Heterogeneous Graph Transformers. | `PyTorch Geometric`, `TypeScript`, `Next.js` |
+| **🏭 [ComminuTech AI (SIH2)](https://github.com/charan300804/SIH2)** | Mining comminution optimization platform with 7 dashboards for energy, ESG, and maintenance. | `Next.js`, `TypeScript`, `Supabase`, `Recharts` |
+| **🚀 [GigFlow Marketplace](https://github.com/charan300804/GigFlow)** | Full-stack freelance marketplace featuring real-time socket communication. | `React`, `Node.js`, `Socket.io`, `Docker` |
+| **📚 [Gyan Setu](https://github.com/charan300804/Gyan-Setu)** | Offline-ready PWA digital learning platform with AI-assisted study paths for rural schools. | `Next.js`, `Firebase`, `Genkit AI`, `TypeScript` |
 
 ---
 
@@ -51,7 +53,7 @@
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://mukthala-shiva-charan-portfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+  <a href="https://mukthala-shiva-charan-portfolio.ai.studio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mukthala-shiva-charan/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   &nbsp;&nbsp;
